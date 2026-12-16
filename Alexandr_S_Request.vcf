@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Александр;S Request;;;
+FN:Александр · S Request штаб
+ORG:S Request штаб
+TITLE:Разработка IT-решений и цифровых продуктов
+TEL;TYPE=CELL:+79624459740
+URL:https://t.me/siderequests
+NOTE:Telegram: @siderequests | Стек: React, Next.js, Node.js, PostgreSQL, Prisma, TypeScript, tRPC
+END:VCARD
